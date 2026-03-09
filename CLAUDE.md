@@ -16,8 +16,8 @@ npx prisma migrate dev  # Run new migrations
 ```
 
 ## Environment Variables
-
-- `ANTHROPIC_API_KEY` — optional; falls back to a mock provider if absent
+T
+- `ANTHROPIC_API_KEY` — 
 - `JWT_SECRET` — defaults to a dev key if not set
 
 ## Architecture
