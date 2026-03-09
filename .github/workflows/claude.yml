@@ -33,7 +33,7 @@ jobs:
       - name: Project Setup # Setup command and start the development server up (before Claude Code runs)
         run: |
           npm run setup
-          npm run dev:deamon
+          npm run dev:daemon 
 
       - name: Run Claude Code
         id: claude
